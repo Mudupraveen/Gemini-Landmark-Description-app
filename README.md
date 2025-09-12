@@ -1,7 +1,3 @@
-Here’s a polished **README.md** for your **Gemini Landmark Description App**:
-
----
-
 # 🏞️ Gemini Landmark Description App
 
 The **Gemini Landmark Description App** uses **AI to identify landmarks from images** and provide **real-time, engaging descriptions**. Powered by **Google Gemini AI**, it integrates **image recognition, Wikipedia data, multilingual support, travel insights, and accessibility features** to deliver an **immersive tourist experience**.
