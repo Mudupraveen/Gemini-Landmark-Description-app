@@ -143,12 +143,6 @@ Gemini-Landmark-App/
 ```
 
 ---
-<details>
-  <summary>🎥 Watch Demo Video</summary>
-
-  [Click here to watch the video](https://drive.google.com/uc?export=view&id=1Q6muLY2pZMjmESONTjRoc9s1fcEQpw2_)
-
-</details>
 
 
 
